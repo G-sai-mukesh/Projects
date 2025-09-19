@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mindful Breathing Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Mindful Breathing</h1>
+
+    <div class="circle-container">
+      <div class="circle"></div>
+      <p id="instruction">Breathe In</p>
+    </div>
+
+    <div class="controls">
+      <label for="duration">Session (minutes):</label>
+      <input id="duration" type="number" min="1" max="60" value="3">
+      <button id="startBtn">Start</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+  </div>
+
+  <audio id="background-audio" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_1a0d2d38d0.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
